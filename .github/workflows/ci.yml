@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: deliberate failure (Proof of Dev section 37 CI-gate smoke)
+      - name: passing check (Proof of Dev section 37 CI-gate smoke)
         run: |
-          echo "This check fails on purpose: the CI gate must refuse to count this push."
-          exit 1
+          echo "CI fixed for the passing leg of the section 37 smoke."
+          ls src/
